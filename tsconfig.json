@@ -1,0 +1,17 @@
+{
+  "compilerOptions": {
+    "allowJs": true,
+    "checkJs": false,
+    "jsx": "react-jsx",
+    "module": "preserve",
+    "moduleResolution": "bundler",
+    "noEmit": true,
+    "skipLibCheck": true,
+    "target": "es2022"
+  },
+  "include": [
+    "App.js",
+    "src/**/*.js"
+  ],
+  "extends": "expo/tsconfig.base"
+}

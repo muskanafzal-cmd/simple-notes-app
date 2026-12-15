@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "Simple Notes",
+    "slug": "simple-notes",
+    "version": "1.0.0",
+    "scheme": "simple-notes",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.simplenotes.app"
+    },
+    "android": {
+      "package": "com.simplenotes.app"
+    },
+    "web": {
+      "output": "static"
+    },
+    "plugins": [
+      "expo-router"
+    ]
+  }
+}
